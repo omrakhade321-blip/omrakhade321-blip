@@ -1,35 +1,168 @@
-<h1 align="center">Hi 👋, I'm Om Rakhade</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<h3 align="center">
+  💻 Computer Engineering Student | Frontend Developer | AI & ML Enthusiast
+</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=omrakhade321-blip&label=Profile%20views&color=0e75b6&style=flat" alt="omrakhade321-blip" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=omrakhade321-blip" alt="omrakhade321-blip" /></a> </p>
-
-- 🔭 I’m currently working on **Sarvai Ai Agent**
-
-- 🌱 I’m currently learning **Ai & Machine Learning**
-
-- 👯 I’m looking to collaborate on **Smart Study Portal**
-
-- 🤝 I’m looking for help with **Caseora Project**
-
-- 💬 Ask me about **Web Developer**
-
-- 📫 How to reach me **omrakhade321@gmail.com**
-
-- ⚡ Fun fact **I am small Actor**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/om rakhade" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="om rakhade" height="30" width="40" /></a>
-<a href="https://instagram.com/om_rakhade321" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="om_rakhade321" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+Ideas+Into+Reality;Exploring+AI+%26+Machine+Learning;Learning+%7C+Building+%7C+Growing" alt="Typing SVG" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://github.com/omrakhade321-blip">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/om-rakhade-805520399">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:omrakhade321@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=omrakhade321-blip&show_icons=true&locale=en&layout=compact" alt="omrakhade321-blip" /></p>
+🚀 About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=omrakhade321-blip&show_icons=true&locale=en" alt="omrakhade321-blip" /></p>
+Hello! I'm Om Rakhade, a Computer Engineering student passionate about technology, software development and innovation.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=omrakhade321-blip&" alt="omrakhade321-blip" /></p>
+🎓 Currently pursuing B.Tech in Computer Engineering.
+
+💻 Interested in Frontend and Software Development.
+
+🤖 Exploring Artificial Intelligence and Machine Learning.
+
+🌱 Currently learning new technologies and improving my coding skills.
+
+🔭 Working on Sarvai AI Agent.
+
+👯 Interested in collaborating on SmartStudy Portal.
+
+🤝 Working on CASEORA.
+
+💡 I enjoy building practical projects and solving real-world problems.
+
+🛠️ Tech Stack & Tools
+
+Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python" />
+</p>
+
+Web Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
+
+Database & Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
+</p>
+
+Currently Exploring
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,tensorflow" />
+</p>
+
+📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=omrakhade321-blip&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=omrakhade321-blip&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img width="65%" src="https://streak-stats.demolab.com?user=omrakhade321-blip&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+📈 Contribution Activity & Commit Graph
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=omrakhade321-blip&theme=tokyonight" width="100%" alt="GitHub Contribution and Activity Graph" />
+</p>
+
+<p align="center">
+  <i>Every contribution is a step towards becoming a better developer.</i>
+</p>
+
+📁 Featured Projects
+
+1. Multi Object Detection
+
+Computer vision project focused on detecting multiple objects.
+
+
+
+2. Online Free Notes
+
+An online notes project designed to make learning resources accessible.
+
+
+
+3. Banking Portal
+
+A banking portal development project.
+
+
+
+💡 Projects I'm Working On
+
+Project
+
+Description
+
+SmartStudy
+
+College learning portal
+
+CASEORA
+
+Software project development
+
+Sarvai AI Agent
+
+AI-powered agent project
+
+DOC CHAT
+
+AI-powered document and college ERP concept
+
+🏆 Certifications & Achievements
+
+IBM SkillsBuild – Artificial Intelligence Fundamentals
+
+IBM SkillsBuild – Project Management Fundamentals
+
+TCS iON Career Edge – AI Foundation
+
+Python Essentials
+
+C Programming Basics
+
+AI Data Engineering Analyst
+
+iBase Internship in Python
+
+Bharatiya Antariksh Hackathon 2026
+
+🌐 Connect With Me
+
+<p align="center">   <a href="https://github.com/omrakhade321-blip">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />   </a>   <a href="https://www.linkedin.com/in/om-rakhade-805520399">     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />   </a>   <a href="mailto:omrakhade321@gmail.com">     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />   </a> </p>
+
+👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=omrakhade321-blip&label=Profile%20Views&color=38BDF8&style=for-the-badge" alt="Profile Views" />
+</p>
+
+<h3 align="center">
+  💙 Thanks for Visiting My Profile!
+</h3>
+
+<p align="center">
+  <b>Keep Learning • Keep Building • Keep Growing 🚀</b>
+</p>
+
+<p align="center">
+  ⭐ If you like my work, feel free to explore my repositories!
+</p>
