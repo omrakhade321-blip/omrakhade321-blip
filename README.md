@@ -85,65 +85,7 @@ Currently Exploring
   <i>Every contribution is a step towards becoming a better developer.</i>
 </p>
 
-📁 Featured Projects
 
-1. Multi Object Detection
-
-Computer vision project focused on detecting multiple objects.
-
-
-
-2. Online Free Notes
-
-An online notes project designed to make learning resources accessible.
-
-
-
-3. Banking Portal
-
-A banking portal development project.
-
-
-
-💡 Projects I'm Working On
-
-Project
-
-Description
-
-SmartStudy
-
-College learning portal
-
-CASEORA
-
-Software project development
-
-Sarvai AI Agent
-
-AI-powered agent project
-
-DOC CHAT
-
-AI-powered document and college ERP concept
-
-🏆 Certifications & Achievements
-
-IBM SkillsBuild – Artificial Intelligence Fundamentals
-
-IBM SkillsBuild – Project Management Fundamentals
-
-TCS iON Career Edge – AI Foundation
-
-Python Essentials
-
-C Programming Basics
-
-AI Data Engineering Analyst
-
-iBase Internship in Python
-
-Bharatiya Antariksh Hackathon 2026
 
 🌐 Connect With Me
 
