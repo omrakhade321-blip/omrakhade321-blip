@@ -1,4 +1,3 @@
-# 👋 Hi, I'm Om Rakhade
 
 \<h3 align="center">
 &#x20; 💻 Computer Engineering Student | Frontend Developer | AI & ML Enthusiast
